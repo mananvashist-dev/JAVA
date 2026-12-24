@@ -5,3 +5,4 @@ public class Main {
         System.out.println("This is the second line!");
     }
 }
+//Java is case sensitive!
