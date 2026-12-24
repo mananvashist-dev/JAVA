@@ -41,6 +41,18 @@ public class Main{
         else{
             System.out.println("You are not a student!");
         }
+        //We will do string and object later on!
+        //we enclose string in double quotes!!
+        //and char in single quotes
+        String name="Manan Vashist";
+        System.out.println("Hello this work is of "+ name);//this is basically concatentaion
+
+        String food="PIZZA";
+        System.out.println("Myfavourite food is: "+food);
+
+        //Now combining different variables!!
+        System.out.println("My name is "+ name + "and i like "+food);
+        
         
         
 }
